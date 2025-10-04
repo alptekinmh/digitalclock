@@ -1,0 +1,17 @@
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\DigitalClock.Form1.resources
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.AssemblyInfo.cs
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\bin\Debug\net6.0-windows\digitalclock.exe
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\bin\Debug\net6.0-windows\digitalclock.deps.json
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\bin\Debug\net6.0-windows\digitalclock.runtimeconfig.json
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\bin\Debug\net6.0-windows\digitalclock.dll
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\bin\Debug\net6.0-windows\digitalclock.pdb
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.dll
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\refint\digitalclock.dll
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.pdb
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\digitalclock.genruntimeconfig.cache
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\ref\digitalclock.dll
+C:\Users\User\OneDrive\Masaüstü\ders\programlama laboratuvarı\2\digitalclock\digitalclock\obj\Debug\net6.0-windows\CustomProgressBar.Form1.resources
